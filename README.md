@@ -139,7 +139,7 @@ hardware LED hack, DTMF, audio profiles and walkie-talkie mode.
 
 ## Danish version
 
-Leder du efter den danske version? Se [easycall](https://github.com/zerored94/easycall).
+Leder du efter den danske version? Se [easycall](https://github.com/brunoclausen/easycall).
 
 ## License
 
