@@ -137,6 +137,10 @@ mistakes I made so you can skip them.
 [MODS.md](MODS.md) has ideas for taking it further: button remapping, long-press,
 hardware LED hack, DTMF, audio profiles and walkie-talkie mode.
 
+## Danish version
+
+Leder du efter den danske version? Se [easycall](https://github.com/zerored94/easycall).
+
 ## License
 
 MIT
