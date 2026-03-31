@@ -1,0 +1,1 @@
+<sip:1007@192.168.1.2>;auth_pass=CHANGE_ME;regint=60;outbound=sip:192.168.1.2:5060;

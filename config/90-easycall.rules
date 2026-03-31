@@ -1,0 +1,4 @@
+# Logitech EasyCall Speakerphone - fast ALSA card nummer
+SUBSYSTEM=="sound", ATTR{id}=="Speakerphone", ATTR{number}="2"
+# Sørg for at asterisk-bruger har adgang
+SUBSYSTEM=="sound", ATTR{id}=="Speakerphone", GROUP="audio", MODE="0660"

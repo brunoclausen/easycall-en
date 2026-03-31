@@ -1,0 +1,27 @@
+# SIP — brug port 5090 så den ikke konflikter med Asterisk på 5060
+sip_listen              0.0.0.0:5090
+
+# Lyd — EasyCall Speakerphone (ALSA card 2)
+audio_player            alsa,plughw:2,0
+audio_source            alsa,plughw:2,0
+audio_alert             alsa,plughw:Speakerphone
+
+# Module path
+module_path             /usr/lib/baresip/modules
+
+# Modules
+module                  alsa.so
+module                  g711.so
+module                  opus.so
+module                  srtp.so
+module                  account.so
+module                  ctrl_tcp.so
+module                  menu.so
+module                  aufile.so
+
+# ctrl_tcp — lytter kun på localhost, port 4444
+# EasyCall-daemon bruger denne til at sende /accept og /hangup
+ctrl_tcp_listen         127.0.0.1:4444
+
+# Ringetone (afspilles via audio_alert device)
+ring_tone               /usr/share/baresip/ring.wav

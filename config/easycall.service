@@ -1,0 +1,14 @@
+[Unit]
+Description=EasyCall Logitech Button Listener
+After=network.target sound.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/easycall/easycall_full.py
+Restart=always
+RestartSec=2
+User=root
+WorkingDirectory=/opt/easycall
+
+[Install]
+WantedBy=multi-user.target
